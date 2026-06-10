@@ -35,16 +35,14 @@ const ContactDetails = ({ t }) => {
       className: 'address',
       icon: <LocationIcon />,
       link: 'https://maps.app.goo.gl/VFpJ7HYHE6Kua5fc7',
-      text: '5055 Old Ellis Point UNIT D25055 Old Ellis Point, Roswell, GA 30076',
+      text: '5055 Old Ellis Point, UNIT D2, Roswell, GA 30076',
     },
-
     {
       className: 'phone',
       icon: <PhoneIcon />,
       link: 'tel:+14709252098',
       text: '+1(470)925-2098',
     },
-
     {
       className: 'email',
       icon: <EmailIcon />,
