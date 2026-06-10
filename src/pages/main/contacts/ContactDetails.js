@@ -16,9 +16,9 @@ const ContactDetails = ({ t }) => {
     },
     {
       className: 'phone',
-      icon: <PhoneIcon />,
+      // icon: <PhoneIcon />,
       link: 'tel:+14237477608',
-      text: '+1(423)747-7608',
+      // text: '+1(000)000-0000',
 
     },
     {

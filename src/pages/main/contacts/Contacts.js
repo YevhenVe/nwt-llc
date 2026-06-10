@@ -1,8 +1,5 @@
 import React from 'react';
 import { useTranslation } from 'react-i18next';
-import { ReactComponent as LocationIcon } from 'assets/icons/Location.svg';
-import { ReactComponent as PhoneIcon } from 'assets/icons/Phone.svg';
-import { ReactComponent as EmailIcon } from 'assets/icons/Email.svg';
 import { ReactComponent as FacebookIcon } from 'assets/icons/Facebook.svg';
 import { ReactComponent as InstagramIcon } from 'assets/icons/Instagram.svg';
 import { ReactComponent as YoutubeIcon } from 'assets/icons/Youtube.svg';
