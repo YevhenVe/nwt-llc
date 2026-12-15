@@ -6,35 +6,12 @@ const ContactDetails = ({ t }) => {
   const ContactDetailsContent = [
     {
       className: 'officeName',
-      text: 'North Carolina Head Office',
+      text: 'Office',
     },
     {
       className: 'address',
       icon: <LocationIcon />,
-      link: 'https://maps.app.goo.gl/dSBFY4gPNvime47L7',
-      text: '203 Creek Ridge Rd, Greensboro, NC 27406, Suite E',
-    },
-    {
-      className: 'phone',
-      // icon: <PhoneIcon />,
-      link: 'tel:+14237477608',
-      // text: '+1(000)000-0000',
-
-    },
-    {
-      className: 'email',
-      icon: <EmailIcon />,
-      link: 'mailto:info@nwt-llc.com',
-      text: 'brian.gray@nwt-llc.com',
-    },
-    {
-      className: 'officeName',
-      text: 'Georgia Branch Office',
-    },
-    {
-      className: 'address',
-      icon: <LocationIcon />,
-      link: 'https://maps.app.goo.gl/VFpJ7HYHE6Kua5fc7',
+      link: 'https://maps.google.com/?cid=8477616010683946355',
       text: '5055 Old Ellis Point, UNIT D2, Roswell, GA 30076',
     },
     {
@@ -46,7 +23,7 @@ const ContactDetails = ({ t }) => {
     {
       className: 'email',
       icon: <EmailIcon />,
-      link: 'mailto:brian.gray@nwt-llc.com',
+      link: 'mailto:info@nwt-llc.com',
       text: 'info@nwt-llc.com',
     },
   ];
