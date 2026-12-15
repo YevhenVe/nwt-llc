@@ -1,8 +1,5 @@
 import React from 'react';
 import { useTranslation } from 'react-i18next';
-import { ReactComponent as LocationIcon } from 'assets/icons/Location.svg';
-import { ReactComponent as PhoneIcon } from 'assets/icons/Phone.svg';
-import { ReactComponent as EmailIcon } from 'assets/icons/Email.svg';
 import { ReactComponent as FacebookIcon } from 'assets/icons/Facebook.svg';
 import { ReactComponent as InstagramIcon } from 'assets/icons/Instagram.svg';
 import { ReactComponent as YoutubeIcon } from 'assets/icons/Youtube.svg';
@@ -53,13 +50,13 @@ const Contacts = () => {
       </div>
       <iframe
         className="map"
-        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d202.58918035197308!2d-79.79507651338093!3d36.02814586762136!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x885319b0b403a25d%3A0x8c40057d48a45d8c!2s203%20Creek%20Ridge%20Rd%20Suite%20E%2C%20Greensboro%2C%20NC%2027406!5e1!3m2!1sen!2sus!4v1764967260745!5m2!1sen!2sus"
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d202.58918035197308!2d-84.3238769!3d34.0517843!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88f5959a5794f9df%3A0x75a68ad86afb1573!2sNew%20World%20Telecom%20LLC%2C%205055%20Old%20Ellis%20Point%20Unit%20D2%2C%20Roswell%2C%20GA%2030076!5e1!3m2!1sen!2sus!4v1764967260745!5m2!1sen!2sus"
         width="100%"
         height="600"
         allowFullScreen=""
         loading="lazy"
         referrerPolicy="no-referrer-when-downgrade"
-        title="2400 Satellite Blvd Suite E, Buford, GA 30518"
+        title="5055 Old Ellis Point, Unit D2, Roswell, GA 30076"
       ></iframe>
       <div className="office-image">
         <img src={OfficeImage} alt="front door of the office" />
